@@ -1,0 +1,5 @@
+lambdas: [0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+ranks: [1, 2, 3, 5, full]
+feature_dim: [16, 32, 64, 128]
+score: g_max
+

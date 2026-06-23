@@ -1,0 +1,4 @@
+methods: [random, euclidean, cosine, fidelity, rbf, rff, projector, gaussian, bilinear]
+gamma_grid: [0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+rff_dims: [16, 32, 64, 128]
+

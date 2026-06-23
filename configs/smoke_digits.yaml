@@ -1,0 +1,16 @@
+dataset: smoke_digits
+ways: 5
+shots: [1, 3, 5, 10]
+known_query_per_class: 20
+unknown_query: 100
+episodes: 500
+seeds: [2027, 2029, 2031, 2036]
+id_classes: [0, 1, 2, 3, 4]
+ood_classes: [5, 6, 7, 8, 9]
+feature_dim: 64
+methods: [random, euclidean, cosine, fidelity, rbf, projector, gaussian, bilinear, rff]
+qipovm:
+  lambdas: [0.01, 0.03, 0.1, 0.3, 1.0, 3.0]
+  ranks: [1, 2, 3, 5, full]
+  score: g_max
+

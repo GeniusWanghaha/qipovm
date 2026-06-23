@@ -1,0 +1,24 @@
+name: qipovm-proto
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - tqdm
+  - pyyaml
+  - joblib
+  - pytest
+  - pytorch
+  - torchvision
+  - h5py
+  - pip
+  - pip:
+      - pennylane
+      - qiskit
+      - qiskit-aer
+
